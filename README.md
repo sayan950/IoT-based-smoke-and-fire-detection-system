@@ -30,4 +30,4 @@ An IoT-based smoke and fire detection and monitoring system built using MQ2 and 
 4. Upload the code and open the **Serial Monitor** at `115200` baud to view live readings.
 
 ## Hardware sample
-![Hardware Setup 1](Hardware_setup_1.jpeg)
+![Hardware Setup 1](Hardware_setup.jpeg)
