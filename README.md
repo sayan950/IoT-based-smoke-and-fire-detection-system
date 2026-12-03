@@ -28,4 +28,6 @@ An IoT-based smoke and fire detection and monitoring system built using MQ2 and 
 2. Select **NodeMCU-32S** (or your ESP32 board) under **Tools > Board** and choose the correct **COM Port**.
 3. Wire the components according to the pin table above.
 4. Upload the code and open the **Serial Monitor** at `115200` baud to view live readings.
-5.
+
+## Hardware sample
+![Hardware Setup 1](Hardware_setup_1.jpeg)
